@@ -1,7 +1,10 @@
 <div align="center">
 
   <a href="https://zeroauth.dev">
-    <img src="https://raw.githubusercontent.com/zeroauth-dev/ZeroAuth/main/public/favicon.svg" width="96" alt="ZeroAuth" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zeroauth-dev/ZeroAuth/main/public/zeroauth-mark-dark.svg">
+      <img src="https://raw.githubusercontent.com/zeroauth-dev/ZeroAuth/main/public/zeroauth-mark.svg" width="120" alt="ZeroAuth" />
+    </picture>
   </a>
 
   <h1>ZeroAuth</h1>
